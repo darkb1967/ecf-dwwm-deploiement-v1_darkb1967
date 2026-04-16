@@ -28,7 +28,7 @@ MICRO API est une application web qui nous aide dans le suivi des choses à fair
 Ce projet nécessite un environnement compatible avec les spécifications suivantes :
 
 * **Serveur :** Apache 2.4
-* **PHP :** 8.4 avec le module PDO_mysql activé
+* **PHP :** 8.4
 * **Base de données :** MariaDB 11.8.5
 
 <div style="page-break-after:always;"></div>
